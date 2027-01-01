@@ -1,11 +1,30 @@
+
 # Server Performance Stats
-A bash script to analyze basic server performance stats
+
+A Bash script to analyze basic server performance statistics.
+
 ---
+
 ## Installation
-1. Clone the Repository
-   `git clone https://github.com/hari-273/scripting.git`
-2. Change Directory
-   `cd scripting`
-3. Elevate permissions
-   `bash chmod +x server.sh`
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/hari-273/scripting.git
+   ```
+
+2. **Change directory**
+   ```bash
+   cd scripting
+   ```
+
+3. **Make the script executable**
+   ```bash
+   chmod +x server.sh
+   ```
+
+4. **Run the script**
+   ```bash
+   ./server.sh
+   ```
+
 ---
