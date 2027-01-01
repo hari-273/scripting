@@ -28,3 +28,5 @@ A Bash script to analyze basic server performance statistics.
    ```
 
 ---
+
+This project is a part of [roadmap.sh](https://roadmap.sh/projects/server-stats) devops-roadmap
